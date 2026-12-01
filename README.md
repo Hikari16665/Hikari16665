@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" alt="Nyankolunii+ — Live with questioning everything. 站点 hikari.bond · 大连 38.91°N · UTC+8 Asia/Shanghai · Telegram @hikari16665" width="862">
+<img src="./assets/header.svg" alt="Nyankolunii+ — Live with questioning everything. 站点 hikari.bond · 绵阳 31.47°N · UTC+8 Asia/Shanghai · Telegram @hikari16665" width="862">
 
 An unremarkable independent software developer.  
 I don't think you'll get anything from reading my profile.  
@@ -15,6 +15,6 @@ submit a issue or pull request to me if you want.
 
 **实验** [hikari.bond](https://hikari.bond) · [UnionBan](https://github.com/Hikari16665/UnionBan-Frontend)
 
-<img src="./assets/contact.svg" alt="联系 CONTACT. contact@hikari.bond · Telegram @hikari16665 · hikari.bond · 大连 本地时间 UTC+8 · 议题和 PR 随到随看" width="862">
+<img src="./assets/contact.svg" alt="联系 CONTACT. contact@hikari.bond · Telegram @hikari16665 · hikari.bond · 绵阳 本地时间 UTC+8 · 议题和 PR 随到随看" width="862">
 
 [contact@hikari.bond](mailto:contact@hikari.bond) · [Telegram @hikari16665](https://t.me/hikari16665) · [hikari.bond](https://hikari.bond)
